@@ -1,0 +1,76 @@
+
+<head>
+      justify-content:center;
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4c2c1bb0d6.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+  <div>
+    <h1>For the Love of My Life ❤️</h1>
+    <p>This is not just a website. It’s my heart, my memories, and my forever — all leading to one question.</p>
+    <button class="heart-btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Begin Our Story 💖</button>
+  </div>
+</header>
+
+<section id="letter">
+  <h2>A Letter Written With Love</h2>
+  <div class="letter">
+    <p>My love,</p>
+    <p>Every smile of yours feels like home. Every moment with you feels like destiny quietly doing its magic. This space exists because words alone were never enough to tell you how deeply I love you.</p>
+    <p>With you, love feels easy, safe, and endlessly beautiful. And today, with all my heart, I ask you the most important question of my life.</p>
+    <p><strong>Will you walk this forever with me?</strong></p>
+    <p>Always yours ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Favorite Moments</h2>
+  <div class="gallery">
+    <div>Add Photo</div><div>Add Photo</div><div>Add Photo</div><div>Add Photo</div>
+  </div>
+</section>
+
+<section>
+  <h2>A Message Just For You</h2>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section>
+  <h2>Countdown To Our Forever</h2>
+  <div class="countdown" id="countdown"></div>
+</section>
+
+<section>
+  <h2>The Question 💍</h2>
+  <div class="proposal">
+    <p style="font-size:1.2rem;margin-bottom:1.5rem">Will you be mine — today, tomorrow, and always?</p>
+    <button class="yes" onclick="alert('She said YES 💍❤️')">YES 💖</button>
+    <button class="no" onclick="this.style.transform='translateX(120px)'">No 🙈</button>
+  </div>
+</section>
+
+<footer>
+  Made with infinite love 💗 | A Valentine’s Proposal
+</footer>
+
+<script>
+  const targetDate=new Date('February 14, 2026 00:00:00').getTime();
+  const el=document.getElementById('countdown');
+  function tick(){
+    const n=new Date().getTime();
+    const d=targetDate-n;
+    const days=Math.floor(d/(1000*60*60*24));
+    const h=Math.floor((d/(1000*60*60))%24);
+    const m=Math.floor((d/(1000*60))%60);
+    const s=Math.floor((d/1000)%60);
+    el.innerHTML=`<div class='time-box'><span>${days}</span>Days</div><div class='time-box'><span>${h}</span>Hours</div><div class='time-box'><span>${m}</span>Minutes</div><div class='time-box'><span>${s}</span>Seconds</div>`
+  }
+  setInterval(tick,1000);tick();
+</script>
+
+</body>
+</html>
